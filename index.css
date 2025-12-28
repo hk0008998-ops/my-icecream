@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #ffb7c8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #ffb7c8;
+}
+
+header nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    color: #b6003f;
+    font-weight: 600;
+}
+
+.buy-btn {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+    color: #d10049;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+    color: #d10049;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+    line-height: 1.1;
+    color: #b6003f;
+}
+
+.hero-text span {
+    color: #d10049;
+}
+
+.hero-buttons {
+    margin: 25px 0;
+}
+
+.btn-1,
+.btn-2 {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-1 {
+    background: #d10049;
+    color: white;
+}
+
+.btn-2 {
+    background: white;
+    color: #d10049;
+    margin-left: 10px;
+}
+
+.hero-img img {
+    width: 350px;
+}
+
+.side-stats {
+    text-align: center;
+    margin-top: 50px;
+    color: #b6003f;
+}
+
+.side-stats h2 {
+    font-size: 50px;
+}
+
+.mini-box {
+    margin-top: 40px;
+    width: 250px;
+}
+
+.milk-img {
+    width: 100px;
+}
+
+.products-page {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+}
+
+.heading {
+    font-size: 50px;
+    color: #b6003f;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #d10049;
+}
+
+.products-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.product-card {
+    width: 280px;
+    padding: 20px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.product-card h2 {
+    margin-top: 20px;
+    color: #b6003f;
+}
+
+.product-card p {
+    margin-top: 15px;
+    color: #333;
+}
+
+.p-img {
+    width: 180px;
+    margin-top: -60px;
+}
+
+.pink {
+    background: #ffc2d1;
+}
+
+.yellow {
+    background: #ffe4b3;
+}
+
+.green {
+    background: #d1f4c9;
+}
